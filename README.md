@@ -9,17 +9,9 @@ LLM evaluation that fails the build on a regression, and agents that finish only
 
 **Open to 2027 full-time roles and internships:** AI/ML Engineer · ML Engineer · Applied AI · AI Automation
 
-<br>
-
-<a href="https://vaibhav3000.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-<a href="https://vaibhav3000.github.io/portfolio/resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-B91C1C?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume (PDF)"></a>
-<a href="https://www.linkedin.com/in/vaibhav-mahore/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:mvaibhav@iisc.ac.in"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://leetcode.com/u/NINJA3000"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
+[Portfolio](https://vaibhav3000.github.io/portfolio/) · [Resume (PDF)](https://vaibhav3000.github.io/portfolio/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/vaibhav-mahore/) · [Kaggle](https://www.kaggle.com/vaibhavmahore) · [LeetCode](https://leetcode.com/u/NINJA3000) · [mvaibhav@iisc.ac.in](mailto:mvaibhav@iisc.ac.in)
 
 </div>
-
----
 
 ## Highlights
 
@@ -30,8 +22,6 @@ LLM evaluation that fails the build on a regression, and agents that finish only
 | **0** breaches in a 49-attack Docker sandbox suite (1 documented residual) | [repo-engineer](https://github.com/vaibhav3000/repo-engineer), verified coding agent |
 | **89% and 99%** parity on 2 of 5 seeds where rotation-free models stay near chance (means ≤57.3%) | [s4-to-mamba](https://github.com/vaibhav3000/s4-to-mamba), Mamba-3 implemented in PyTorch |
 | **Top 100** national finalist | Amazon ML Challenge 2026 |
-
----
 
 ## Featured projects
 
@@ -65,8 +55,6 @@ Minimal S4D, Mamba, Mamba-2 (chunked SSD) and Mamba-3 in pure PyTorch, verified 
 
 [Code](https://github.com/vaibhav3000/s4-to-mamba) · [Live demo](https://vaibhav3000.github.io/s4-to-mamba/) · [Report (PDF)](https://github.com/vaibhav3000/s4-to-mamba/blob/main/reports/Efficient_Sequence_Modeling_S4_to_Mamba3.pdf) · [Case study](https://vaibhav3000.github.io/portfolio/projects/s4-to-mamba/)
 
----
-
 ## Experience
 
 **AI/ML Research Intern · Ericsson India** · Bengaluru · May 2026 - Jul 2026<br>
@@ -75,44 +63,17 @@ Benchmarked WiMamba (a Mamba wireless model) against a Transformer on AWS A10G G
 **Machine Learning Engineer · Alignerr and micro1** · Remote · May 2025 - Aug 2025<br>
 Wrote reasoning traces and tool-use data for LLM post-training (Alignerr), and built model evaluation, validation and data-preprocessing workflows in Python with TensorFlow and scikit-learn (micro1).
 
----
-
 ## Achievements and certifications
 
 - **Amazon ML Challenge 2026:** Top 100 national finalist; led Team AutoML.
 - **Oracle Cloud Infrastructure Certified Professional:** [Generative AI](https://catalog-education.oracle.com/ords/certview/sharebadge?id=C8C59C8EE1F738F93AE1E79B0F626F32159AB49DFD29856207D8FD1DC48277DA) and [Data Science](https://catalog-education.oracle.com/ords/certview/sharebadge?id=E89DD81DBC3358706048B3C0BE990728217104E5BF4E7543F6D15C4D60EFF669)
 
----
-
 ## Tech stack
 
-**Languages**<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-
-**ML and deep learning**<br>
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
-**LLM systems**<br>
-`RAG` `LLM evaluation and regression testing` `tracing` `tool calling` `agent runtimes` `Gemini / OpenAI APIs`
-
-**Engineering and MLOps**<br>
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
+**Languages:** Python, C++, SQL, Bash<br>
+**ML and deep learning:** PyTorch, TensorFlow, scikit-learn, Hugging Face, NumPy, Pandas<br>
+**LLM systems:** RAG, LLM evaluation and regression testing, tracing, tool calling, agent runtimes, Gemini / OpenAI APIs<br>
+**Engineering and MLOps:** GitHub Actions, Docker, pytest, Playwright, AWS, Linux, Git
 
 ## Beyond the code
 
