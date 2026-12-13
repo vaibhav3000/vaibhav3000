@@ -9,7 +9,7 @@ LLM evaluation that fails the build on a regression, and agents that finish only
 
 **Open to 2027 full-time roles and internships:** AI/ML Engineer · ML Engineer · Applied AI · AI Automation
 
-[Portfolio](https://vaibhav3000.github.io/portfolio/) · [Resume (PDF)](https://vaibhav3000.github.io/portfolio/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/vaibhav-mahore/) · [Kaggle](https://www.kaggle.com/vaibhavmahore) · [LeetCode](https://leetcode.com/u/NINJA3000) · [mvaibhav@iisc.ac.in](mailto:mvaibhav@iisc.ac.in)
+<a href="https://vaibhav3000.github.io/portfolio/"><img src="assets/links/portfolio.png" height="32" alt="Portfolio"></a>&nbsp;<a href="https://vaibhav3000.github.io/portfolio/resume.pdf"><img src="assets/links/resume.png" height="32" alt="Resume (PDF)"></a>&nbsp;<a href="https://www.linkedin.com/in/vaibhav-mahore/"><img src="assets/links/linkedin.png" height="32" alt="LinkedIn"></a>&nbsp;<a href="https://www.kaggle.com/vaibhavmahore"><img src="assets/links/kaggle.png" height="32" alt="Kaggle"></a>&nbsp;<a href="https://leetcode.com/u/NINJA3000"><img src="assets/links/leetcode.png" height="32" alt="LeetCode"></a>&nbsp;<a href="mailto:mvaibhav@iisc.ac.in"><img src="assets/links/email.png" height="32" alt="Email: mvaibhav@iisc.ac.in"></a>
 
 </div>
 
